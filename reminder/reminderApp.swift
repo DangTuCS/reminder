@@ -13,5 +13,7 @@ struct reminderApp: App {
         WindowGroup {
             ContentView()
         }
+        .windowStyle(.hiddenTitleBar)
+        .defaultSize(width: 620, height: 550)
     }
 }
